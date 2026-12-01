@@ -71,7 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d9589ad4e98504035195c70aa99e1e7d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-0508618caa1d256af916c83e0797e277.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -425,22 +425,28 @@ dbl (3): releve_nr, layer, cover_perc
 <span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>              <span class="at">values_fill =</span> <span class="dv">0</span>) <span class="ot">-&gt;</span> spe_wide</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(spe)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(spe_wide)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 2,277 × 4
-   releve_nr species                  layer cover_perc
-       &lt;dbl&gt; &lt;chr&gt;                    &lt;dbl&gt;      &lt;dbl&gt;
- 1         1 Acer campestre               1       20  
- 2         1 Acer campestre               7        0.5
- 3         1 Acer platanoides             7        0.1
- 4         1 Anemone                      6        0.5
- 5         1 Bromus ramosus agg.          6        0.1
- 6         1 Carex digitata               6        3  
- 7         1 Carex michelii               6        0.1
- 8         1 Carex montana                6        0.5
- 9         1 Carpinus betulus             7        0.5
-10         1 Cephalanthera damasonium     6        0.1
-# ℹ 2,267 more rows</code></pre>
+<pre><code># A tibble: 2,277 × 368
+   releve_nr species  layer Acer_campestre_1 Acer_campestre_7 Acer_platanoides_7
+       &lt;dbl&gt; &lt;chr&gt;    &lt;dbl&gt;            &lt;dbl&gt;            &lt;dbl&gt;              &lt;dbl&gt;
+ 1         1 Acer_ca…     1               20              0                  0  
+ 2         1 Acer_ca…     7                0              0.5                0  
+ 3         1 Acer_pl…     7                0              0                  0.1
+ 4         1 Anemone      6                0              0                  0  
+ 5         1 Bromus_…     6                0              0                  0  
+ 6         1 Carex_d…     6                0              0                  0  
+ 7         1 Carex_m…     6                0              0                  0  
+ 8         1 Carex_m…     6                0              0                  0  
+ 9         1 Carpinu…     7                0              0                  0  
+10         1 Cephala…     6                0              0                  0  
+# ℹ 2,267 more rows
+# ℹ 362 more variables: Anemone_6 &lt;dbl&gt;, Bromus_ramosus_agg._6 &lt;dbl&gt;,
+#   Carex_digitata_6 &lt;dbl&gt;, Carex_michelii_6 &lt;dbl&gt;, Carex_montana_6 &lt;dbl&gt;,
+#   Carpinus_betulus_7 &lt;dbl&gt;, Cephalanthera_damasonium_6 &lt;dbl&gt;,
+#   Convallaria_majalis_6 &lt;dbl&gt;, Cornus_mas_4 &lt;dbl&gt;, Corylus_avellana_7 &lt;dbl&gt;,
+#   Crataegus_laevigata_4 &lt;dbl&gt;, Crataegus_monogyna_s.lat._7 &lt;dbl&gt;,
+#   Euonymus_verrucosus_7 &lt;dbl&gt;, Fragaria_moschata_6 &lt;dbl&gt;, …</code></pre>
 </div>
 </div>
 </section>

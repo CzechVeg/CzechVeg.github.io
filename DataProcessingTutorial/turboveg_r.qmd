@@ -252,6 +252,12 @@ Second, I can add a concept that groups several taxa into higher units, e.g. tax
 
 Last but not least. I can directly add much more information into such a table. For example invasion status, growth form or anything else. Here we have an indication of whether the species is nonvascular.
 
+First, we will check if all species codes are available in our translation file - is there anything left that is not in the translation table? Here the output is a tibble with no rows, so it is OK. If there were a problem, we would add a pipe to write the output directly (%\>% write_excel_csv(“data/add_to_nomenclature”)) and fix the translation table in Excel.
+
+```{r}
+tvabund %>% anti_join(nomenclature)
+```
+
 I might want to check how the species are translated using my translation file and select just these matching rows. Either create a variable called selection, indicating if the species is in the subset or not.
 
 ```{r}

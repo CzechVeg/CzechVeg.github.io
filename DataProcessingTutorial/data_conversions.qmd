@@ -75,7 +75,7 @@ spe %>%
 ```
 
 ```{r}
-tibble(spe)
+tibble(spe_wide)
 ```
 
 ## 3.2 JUICE input files
